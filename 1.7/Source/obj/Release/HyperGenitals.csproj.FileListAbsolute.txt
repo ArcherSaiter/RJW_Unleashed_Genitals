@@ -1,0 +1,8 @@
+E:\RJW\hyper-genitals\1.7\Assemblies\HyperGenitals.deps.json
+E:\RJW\hyper-genitals\1.7\Assemblies\HyperGenitals.dll
+E:\RJW\hyper-genitals\1.7\Source\obj\Release\HyperGenitals.csproj.AssemblyReference.cache
+E:\RJW\hyper-genitals\1.7\Source\obj\Release\HyperGenitals.GeneratedMSBuildEditorConfig.editorconfig
+E:\RJW\hyper-genitals\1.7\Source\obj\Release\HyperGenitals.csproj.CoreCompileInputs.cache
+E:\RJW\hyper-genitals\1.7\Source\obj\Release\HyperGenitals.dll
+E:\RJW\hyper-genitals\1.7\Source\obj\Release\refint\HyperGenitals.dll
+E:\RJW\hyper-genitals\1.7\Source\obj\Release\ref\HyperGenitals.dll

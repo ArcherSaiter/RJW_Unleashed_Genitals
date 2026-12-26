@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+	<name>RJW_Unleashed_Genitals</name>
+	<author>Archer</author>
+	<modVersion>1.0.0</modVersion>
+	<packageId>rjw.unleashed.genitals</packageId>
+	<supportedVersions>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>
+Hyper-sized penises and vaginas for Sized Apparel, in the same style and with the same growth steps the base mod uses for sizes 0-5. Six new sizes (6-11) per part, drawn from upscaled copies of Sized Apparel's own art, so nothing deviates from its look.
+
+- Penises, including the Foreskin and Uncut variants, plus the Archotech, Bionic, Demon, Hydraulic and Orc implants and the equine penis, grow to six hyper sizes on every body type.
+- Vaginas grow to six hyper sizes, front and back views included, along with the Archotech, Bionic, Hydraulic, canine, equine and insect variants.
+- Anuses get the same six hyper sizes (north view, where Sized Apparel draws the part), including the implant variants and the donut variation.
+- Horniness variants (the erection/engorgement art) get the same hyper sizes.
+- RJW's part numbers follow: the parts slider on the sex card runs to 2.2, with new stages (Monstrous to Mythic for penises, Fathomless to Unfathomable for vaginas and anuses), and length, girth and depth keep growing past the world-record end of the base tables. Fluid output scales with severity the same way RJW already does, uncapped. Character Editor can edit hyper sizes too: its size cap is raised to the part's top stage and the preview refreshes as you drag.
+- Animals too: with the RJW Animal Graphics Addon loaded, its _Lewd genital overlays are upscaled per animal race (dogs, cats, horses, cows, elephants, dragons, insects, slimes and the rest), so hyper-sized parts show on hyper-sized animals as well. The addon's overlay is a penis overlay; animal vaginas get the hyper numbers but the addon ships no female overlay art to upscale.
+- Settings: the biggest hyper size drawn, whether animals get the hyper overlays, and spawn-time hyper sizes: a hyper spawn chance that lets newly spawned parts reach hyper sizes on any creature that validly spawns parts, either as a flat re-roll or as a unified extended gaussian spanning 0-2.2 - a bell peaked at medium sizes with a very low hyper tail at low chances - with a configurable minimum part size for its low end and a per-size minimum spawn chance (0.1% by default) so no size becomes impossible.
+
+Base art from Sized Apparel for RJW; animal overlay art derived from RJW - Animal Graphics Addon. This mod contains no new drawn art: every texture is an upscale of the source texture.
+	</description>
+	<modDependencies>
+		<li>
+			<packageId>OTYOTY.SizedApparel</packageId>
+			<displayName>Sized Apparel for RJW (SAR version)</displayName>
+			<downloadUrl>https://gitgud.io/ll.mirrors/sized-apparel-zero</downloadUrl>
+		</li>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+		</li>
+		<li>
+			<packageId>rim.job.world</packageId>
+			<displayName>RimJobWorld</displayName>
+		</li>
+	</modDependencies>
+	<loadAfter>
+		<li>brrainz.harmony</li>
+		<li>OTYOTY.SizedApparel</li>
+		<li>rim.job.world</li>
+		<li>shauaputa.rimnudeworldzoo</li>
+		<li>hades.SizedApparelBodyTypes</li>
+	</loadAfter>
+</ModMetaData>

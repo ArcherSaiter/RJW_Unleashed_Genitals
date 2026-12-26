@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<HG_animalHyper_label>Hyper sizes on animals</HG_animalHyper_label>
+	<HG_animalHyper_tooltip>Draws the RJW Animal Graphics Addon's _Lewd textures upscaled once an animal's part severity reaches hyper sizes (size 6+). Falls back to the base texture when the upscaled one is missing.</HG_animalHyper_tooltip>
+	<HG_maxSize_label>Biggest hyper size drawn</HG_maxSize_label>
+	<HG_maxSize_tooltip>How far hyper sizes are drawn. The pawns themselves keep their full size; sizes past this are drawn at this one. Sizes 0-5 are Sized Apparel's own art; 6-11 come from this mod.</HG_maxSize_tooltip>
+	<HG_spawnChance_label>Hyper spawn chance</HG_spawnChance_label>
+	<HG_spawnChance_tooltip>How often newly spawned parts (penis, vagina or anus, on any creature that validly spawns parts) reach hyper sizes. Uniform mode: this is the chance of a flat re-roll across 1.2-2.2. Unified gaussian mode: the probability mass the bell's tail above 1.2 gets - the spread is solved from it, so 1-5% gives the intended shape: small low, medium high, large low, hyper very low. 0% collapses to RJW's vanilla spread. Breasts are not affected.</HG_spawnChance_tooltip>
+	<HG_spawnGaussian_label>Unified extended gaussian</HG_spawnGaussian_label>
+	<HG_spawnGaussian_tooltip>Replaces the spawn roll with a single gaussian spanning the whole 0-2.2 range instead of RJW's 0-1 base plus a separate hyper re-roll: a bell peaked at medium sizes with low tails at both ends and a very low hyper tail. The chance above sets how much mass the hyper tail gets. Off: the hyper roll is a flat re-roll gated by the chance.</HG_spawnGaussian_tooltip>
+	<HG_spawnMinSize_label>Minimum part size</HG_spawnMinSize_label>
+	<HG_spawnMinSize_tooltip>Low clamp of the unified gaussian: new parts keep their tail above this value. 0.001 by default, so nothing is cut off below RJW's own floor; raise it to stop the bell's left tail piling at micro sizes.</HG_spawnMinSize_tooltip>
+	<HG_spawnMinProb_label>Minimum spawn chance per size</HG_spawnMinProb_label>
+	<HG_spawnMinProb_tooltip>Minimum chance that a part of any given size can spawn: a small uniform component over the whole range keeps every size slice at least this probable, so no size becomes impossible even when the bell starves it. 0.1% by default.</HG_spawnMinProb_tooltip>
+</LanguageData>
